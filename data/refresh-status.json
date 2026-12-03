@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "outcome": "preserved",
-  "attemptedAt": "2026-12-02T13:28:52.450Z",
+  "attemptedAt": "2026-12-03T17:45:37.124Z",
   "lastValidSnapshotAt": "2026-09-09T09:10:15.510Z",
   "reason": "Apify 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Too many outstanding invoices\"\n  }\n}",
   "dataPreserved": true,
@@ -16,11 +16,11 @@
     "planLimitUsd": 29,
     "remainingToSoftLimitUsd": 23.2,
     "softWarning": false,
-    "runs": 2,
+    "runs": 3,
     "successfulRuns": 0,
-    "failedRuns": 2,
+    "failedRuns": 3,
     "costKnownRuns": 0,
-    "unknownCostRuns": 2,
+    "unknownCostRuns": 3,
     "observedAt": null,
     "periodStart": null,
     "periodEnd": null
