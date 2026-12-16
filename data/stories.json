@@ -3,7 +3,7 @@
   "provider": "Apify",
   "actor": "intropix~instagram-stories-scraper",
   "updatedAt": "2026-09-10T04:25:16.738Z",
-  "generatedAt": "2026-09-13T18:50:30.011Z",
+  "generatedAt": "2026-12-16T23:08:04.404Z",
   "enabled": true,
   "intervalHours": 12,
   "timezone": "Asia/Dubai",
@@ -688,9 +688,9 @@
     }
   ],
   "budget": {
-    "month": "2026-09",
+    "month": "2026-12",
     "limitUsd": 8,
-    "reservedOrSpentUsd": 1.3590499999999999,
+    "reservedOrSpentUsd": 0,
     "lastStatus": "Previous collection needs review; paid retry withheld"
   },
   "runs": [
