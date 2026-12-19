@@ -3,7 +3,7 @@
   "provider": "Apify",
   "actor": "intropix~instagram-stories-scraper",
   "updatedAt": "2026-09-10T04:25:16.738Z",
-  "generatedAt": "2026-12-19T10:10:18.595Z",
+  "generatedAt": "2026-12-19T19:53:27.391Z",
   "enabled": true,
   "intervalHours": 12,
   "timezone": "Asia/Dubai",
