@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "outcome": "preserved",
-  "attemptedAt": "2026-12-30T11:30:13.929Z",
+  "attemptedAt": "2026-12-30T21:46:14.874Z",
   "lastValidSnapshotAt": "2026-12-25T13:01:07.304Z",
   "reason": "Apify 403: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}",
   "dataPreserved": true,
@@ -16,11 +16,11 @@
     "planLimitUsd": 29,
     "remainingToSoftLimitUsd": 16.7827,
     "softWarning": false,
-    "runs": 123,
+    "runs": 124,
     "successfulRuns": 99,
-    "failedRuns": 24,
+    "failedRuns": 25,
     "costKnownRuns": 100,
-    "unknownCostRuns": 23,
+    "unknownCostRuns": 24,
     "observedAt": null,
     "periodStart": null,
     "periodEnd": null
